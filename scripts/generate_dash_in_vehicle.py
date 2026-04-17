@@ -2,6 +2,7 @@
 """Generate dash-in-vehicle renders using the dash reference + a specific layout image.
 Gemini gets two input images per request: the product shot (for geometry) and the layout (for on-screen content)."""
 import base64, json, os, sys, time, pathlib, urllib.request
+import _env  # loads .env into os.environ
 
 API_KEY = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY") or ""
 assert API_KEY, "Set GEMINI_API_KEY env var"

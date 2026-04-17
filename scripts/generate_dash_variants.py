@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Generate environment/vehicle variants of the PGP dash using the ref render as input image."""
 import base64, json, os, sys, time, pathlib, urllib.request
+import _env  # loads .env into os.environ
 
 API_KEY = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY") or ""
 assert API_KEY, "Set GEMINI_API_KEY env var"
