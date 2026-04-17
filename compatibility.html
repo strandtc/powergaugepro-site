@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Compatibility — Plug &amp; Play with Every Major ECU · Power Gauge Pro</title>
+<meta name="description" content="Native profiles for Holley, Haltech, ECUMaster, MegaSquirt, Motec, Fuel Tech. Editable CAN bus. No ECU? Our IO expanders fill in." />
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="/css/main.css"/><link rel="icon" type="image/png" href="/assets/img/logo.png"/>
+</head><body>
+<nav class="nav"><a href="/"><img class="nav__logo" src="/assets/img/logo.png" alt="PGP"/></a>
+<div class="nav__links"><a href="/">Home</a><a href="/digital-dash.html">Digital Dash</a><a href="/customization.html">Customize</a><a href="/compatibility.html" class="active">Compatibility</a><a href="/durability.html">Durability</a><a href="/for/">For</a><a href="/gallery.html">Gallery</a><a href="/contact.html">Contact</a></div>
+<a href="/contact.html" class="nav__cta">Reserve →</a>
+<button class="nav__burger" aria-label="Menu"><span></span><span></span><span></span></button></nav>
+
+<section class="page-hero">
+  <div class="page-hero__bg" style="background-image:url('/assets/generated/hero-compat.png')"></div>
+  <div class="scroll-ring"></div>
+  <div class="container">
+    <div class="crumbs"><a href="/">PGP</a><span class="sep">/</span><span>Compatibility</span></div>
+    <div class="eyebrow" style="margin-bottom:24px">Plug &amp; Play / CAN Open / IO Expandable</div>
+    <h1 class="display-xl">Plugs in. <span class="accent glow-text">Plays nice.</span></h1>
+    <p class="lead" style="margin-top:32px; max-width:58ch">PGP was built from the start to talk to the hardware you already own — and the hardware you're still dreaming about.</p>
+  </div>
+</section>
+
+<section class="compat" style="background:var(--bg)">
+  <div class="container">
+    <div class="section-head reveal">
+      <div><div class="eyebrow" style="margin-bottom:18px">Native ECU Profiles</div><h2 class="display-lg">Six <span class="accent">plug-n-play</span> platforms.</h2></div>
+      <p class="right muted">Native profiles for every major standalone. Drop the harness in, pick your ECU in setup, and every parameter is mapped.</p>
+    </div>
+    <div class="compat__grid reveal">
+      <div class="ecu-card"><div class="name">Holley</div><div class="stat">Native · Terminator X / Dominator / HP</div></div>
+      <div class="ecu-card"><div class="name">Haltech</div><div class="stat">Native · Elite / Nexus / IC-7</div></div>
+      <div class="ecu-card"><div class="name">ECUMaster</div><div class="stat">Native · EMU Black / Classic</div></div>
+      <div class="ecu-card"><div class="name">MegaSquirt</div><div class="stat">Native · MS3 / MS3Pro</div></div>
+      <div class="ecu-card"><div class="name">Motec</div><div class="stat">Native · M1 / M150 / M130</div></div>
+      <div class="ecu-card"><div class="name">Fuel Tech</div><div class="stat">Native · FT450 / FT550 / FT600</div></div>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--bg-1); border-top:1px solid var(--line); border-bottom:1px solid var(--line)">
+  <div class="container grid-2">
+    <img src="/assets/img/dash-plugs.png" alt="Dashboard connectors" style="border:1px solid var(--line); border-radius:4px"/>
+    <div class="stack-lg">
+      <div class="eyebrow">CAN OPEN</div>
+      <h2 class="display-md">Editable <span class="accent">CAN bus</span> for everything else.</h2>
+      <p class="muted">Running a stock OEM, a one-off factory tune, or an ECU nobody's heard of yet? Drop in its DBC file, map the IDs, choose the endianness, and you're in. Two full CAN 2.0 ports mean you can integrate an ECU and a BMS or nav module simultaneously.</p>
+      <ul class="spec-list">
+        <li><span class="k">Protocol</span><span class="v">CAN 2.0A / 2.0B</span><span class="n">std/ext</span></li>
+        <li><span class="k">Baud</span><span class="v">125k · 250k · 500k · 1M</span><span class="n">4 rates</span></li>
+        <li><span class="k">DBC Import</span><span class="v">Native · drag &amp; drop</span><span class="n">open</span></li>
+        <li><span class="k">Ports</span><span class="v">2 × simultaneous</span><span class="n">dual</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- OBD-II + J1939 -->
+<section style="background:var(--bg)">
+  <div class="container">
+    <div class="section-head reveal">
+      <div><div class="eyebrow" style="margin-bottom:18px">Beyond Standalone ECUs</div><h2 class="display-lg">Your daily. Your <span class="accent">work truck.</span></h2></div>
+      <p class="right muted">Most dashes only talk to standalone race ECUs. PGP speaks the languages your stock car, your diesel pickup, and your shop truck were already built on.</p>
+    </div>
+
+    <div class="feature-grid reveal">
+      <div class="feat">
+        <div class="feat__num">PROTOCOL / OBD-II</div>
+        <h3>Your 2008 Camry. Your wife's Tahoe.</h3>
+        <p>Native OBD-II means any stock vehicle from roughly '96 on can feed live data to a PGP dash. RPM, speed, coolant, fuel trims, the works.</p>
+      </div>
+      <div class="feat">
+        <div class="feat__num">AUTO-DISCOVERY</div>
+        <h3>Scan what your ECU supports.</h3>
+        <p>Point-and-shoot PID scanner walks your ECU and figures out which parameters it actually streams. No guessing, no DBC hunting.</p>
+      </div>
+      <div class="feat">
+        <div class="feat__num">PROTOCOL / J1939</div>
+        <h3>Diesel pickups. Semis. Tractors.</h3>
+        <p>Full J1939 support brings the dash to heavy-duty trucks, farm equipment, RVs, and commercial fleets. Fuel rate, DEF level, exhaust temp, engine hours.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--bg-1); border-top:1px solid var(--line); border-bottom:1px solid var(--line)">
+  <div class="container grid-2">
+    <div class="stack-lg">
+      <div class="eyebrow">NO ECU? NO PROBLEM.</div>
+      <h2 class="display-md">IO expanders fill <span class="outline">in the gaps.</span></h2>
+      <p class="muted">Running points ignition, carbs, or a factory setup you don't want to touch? Bolt on a PGP IO expander and wire your sensors directly. PGP ingests analog voltages, thermistors, frequency inputs, and digital signals — and renders them on your chosen layout.</p>
+      <ul class="spec-list">
+        <li><span class="k">Analog</span><span class="v">0-5V · 0-12V · thermistor · potentiometer</span><span class="n">direct</span></li>
+        <li><span class="k">Digital</span><span class="v">Switched inputs · counter · frequency</span><span class="n">direct</span></li>
+        <li><span class="k">Aliasing</span><span class="v">Friendly names for raw channels</span><span class="n">clean</span></li>
+        <li><span class="k">Math</span><span class="v">Unit conversion · averaging · min/max tracking</span><span class="n">derived</span></li>
+      </ul>
+    </div>
+    <img src="/assets/img/beach-classic.png" alt="Classic car PGP integration" style="border:1px solid var(--line); border-radius:4px" data-parallax="0.18"/>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container cta-band__inner">
+    <h2>Don't see your ECU?</h2>
+    <a class="btn" href="/contact.html">Ask us — odds are we support it <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</section>
+
+<footer><div class="container"><div class="foot-grid">
+<div class="foot-col"><img class="logo-mark" src="/assets/img/logo.png" alt="PGP"/><p class="muted" style="font-size:14px;max-width:34ch">Race-grade digital dashboards, designed in Michigan.</p></div>
+<div class="foot-col"><h4>Product</h4><a href="/digital-dash.html">Digital Dash</a><a href="/customization.html">Customization</a><a href="/compatibility.html">Compatibility</a><a href="/durability.html">Durability</a></div>
+<div class="foot-col"><h4>Company</h4><a href="/gallery.html">Gallery</a><a href="/contact.html">Contact</a></div>
+<div class="foot-col"><h4>Follow</h4><a href="https://facebook.com/powergaugepro" target="_blank">Facebook</a><a href="https://instagram.com/powergaugepro" target="_blank">Instagram</a></div>
+</div><div class="foot-bottom"><div>© <span data-year></span> Power Gauge Pro LLC</div><div>Made in USA</div></div></div></footer>
+<script src="/js/main.js" defer></script>
+</body></html>
